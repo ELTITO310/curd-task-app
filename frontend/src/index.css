@@ -1,0 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=Happy+Monkey&family=Henny+Penny&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import "tailwindcss";
+
+@plugin "tailwindcss/typography";
+
+@theme {
+    --font-roboto: "Roboto", sans-serif;
+    --font-happy-monkey: "Happy Monkey", sans-serif;
+    --font-henny-penny: "Henny Penny", sans-serif;
+}
